@@ -17,24 +17,22 @@ La aplicación está diseñada siguiendo buenas prácticas de React, modularidad
 
 ### 1. Listado de personajes
 - Cada personaje se muestra en una tarjeta (`CharacterCard`) con:
-  - Nombre
+  - Name
   - Imagen / Avatar
-  - Planeta
+  - Planet
+  - URL
 - Las tarjetas se muestran en un grid responsive (`CharacterList`).
 
 ### 2. Selección de personaje
 - Al hacer clic en un personaje se abre el componente `CharacterDetail`.
 - Se resaltan visualmente los personajes seleccionados.
-- Muestra:
-  - Nombre, estado, especie, tipo, género
-  - Ubicación actual
-  - Otros personajes que viven en ese planeta
-
+- Muestra: Name, status, species, type, gender, location
+  
 ### 3. Filtros
 - Componente `SearchFilters` permite filtrar por:
-  - Nombre
-  - Especie
-  - Ubicación
+  - Name
+  - Species
+  - Location
 - El filtrado se realiza en tiempo real usando el estado centralizado en `App.js`.
 
 ### 4. Favoritos
@@ -66,5 +64,4 @@ src/
 ## Instalación
 
 1. Clonar el repositorio:
-```bash
 git clone https://github.com/Magutor/prueba-frontend.react.git
